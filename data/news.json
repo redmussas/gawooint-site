@@ -1,43 +1,97 @@
 {
- "updated": "2026-12-06T01:55:17.289132+00:00",
+ "updated": "2026-12-07T02:06:48.342125+00:00",
  "keepDays": 30,
  "items": {
   "ko": [
    {
-    "title": "반도체 29.9% 늘고 비반도체 1.5% 전망…관세·칩 통제 겹친 2027년 한국 수출",
-    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNaVhWWFR1SC1ueWRrWkNYbTF3MnBORWpEQ2JvM2hpVVBncnZNREdkemhvSUJ1T28xUjB1djY4eUhSYi04MVFVTW1HdGNTYm1jcE5NWjRUa3JNWmNsTmU4Q3JWM05ON28wSkY3QnpJSC1BM1ltdHhnT2FrdERqc0RKNTJn?oc=5",
-    "source": "글로벌이코노믹",
-    "date": "2026-12-06T00:58:32+00:00",
-    "day": "2026-12-06",
+    "title": "해외 창고 없어도 현지 배송까지…수출기업 물류비 최대 1300만원 지원",
+    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1TejcwN2RJbEZtLVlBRV85Q200WS1UWEwyYkZyMGV1Y2FIeHk3elZIYmlKamVfOFIteVhlRkRzb1MtUUpjdUlWSGhNN08xVlVLWmNYMEVZYw?oc=5",
+    "source": "데일리안",
+    "date": "2026-12-07T02:00:00+00:00",
+    "day": "2026-12-07",
+    "cat": "logistics",
+    "score": 7
+   },
+   {
+    "title": "KT&G, 무역의 날 ‘수출의 탑’ 수상... 역대 최대 수출실적 달성",
+    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1qRU1yWng5Q25wbDBselFwUDhXSzFXaVlVcTl0STNUOV9MUlNNNjNScHdjODA3ZFM5Vkxyb3NEdVljZzl5UmIyaXlSa0M1bjl2WTBGSjZoOFczcl84M0cySFdqRnV1TEowd1U2ZFloeWg4Zw?oc=5",
+    "source": "충남일보",
+    "date": "2026-12-07T01:26:43+00:00",
+    "day": "2026-12-07",
     "cat": "policy",
     "score": 6
    },
    {
-    "title": "한·메르코수르 무역협정 협상 5년 만에 재개…2.7억명 남미시장 겨냥",
-    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9pZnVqN3I4eVlPN3hEcTQ4LXFRRnBBUlJUWlZBUmxTWG1BbDlDUWRwQnFzSEdFSm80aTVOejRoMDhUX0RnejdHTHBZVjM3MzZGdmRjRkstR3JxWkJZRDI2RkZiYTNkcnM?oc=5",
-    "source": "경기매일",
-    "date": "2026-12-06T00:52:31+00:00",
-    "day": "2026-12-06",
+    "title": "[포스트 K반도체] 내년도 K수출 1조 4천억 불…\"반도체 이후 신 무역통상 전략 시급",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE16dUF3MjRidGpZM1paZWI2d0hwdkFKclZ4UXgzaDhrbl9NVnpjYzFadGEyY0FIalVyR2E2RUFCWV9XWjNtdlh1a3RNbnpRUUdTRkNidWdiMXNUMUlGVXRFRDMwOF9nZTBSWENfcmNn?oc=5",
+    "source": "이코노미톡뉴스",
+    "date": "2026-12-07T01:19:29+00:00",
+    "day": "2026-12-07",
     "cat": "policy",
-    "score": 5
+    "score": 9
    },
    {
-    "title": "수출 1조달러 시대 열었지만⋯美 관세·EU 쿼터·日 반덤핑 '포위망'",
-    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9oSTYxUFdyaUVOLVBwbnhqV21VdF9GME4zaDNmbFJvSlgtVXVZeTVGdXZVSWxiWmR3Ql9kb1prU1MyQzJfNWlnTGlONA?oc=5",
-    "source": "아이뉴스24",
-    "date": "2026-12-06T00:00:01+00:00",
-    "day": "2026-12-06",
+    "title": "롯데인프라셀·롯데패키징솔루션즈, 무역의 날 '수출의 탑' 동반 수상",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBlQ3duOWlUbXpYOXI1S1ZIamdwOUVabkhCV3ZOTGN1ZkFkd3l6NXZKQUFPMGU1UVR6THZ4V2lwY0tfNG9PRFMyN0VQQWNiRTN0eFNFVDlaeXUxd1JXXzhaekFJNXFGcWVv?oc=5",
+    "source": "공감신문",
+    "date": "2026-12-07T00:53:34+00:00",
+    "day": "2026-12-07",
     "cat": "policy",
     "score": 6
    },
    {
-    "title": "충남도, 무역의 날 대통령 기관표창…수출 지원 최우수 광역자치단체 선정",
-    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE10UVVDajROdUUyQnVKTUFLUjRqYnYyY2dId3ZPQ2VRNlB6WUpzVnFCR3NKUzVibEQ5YXI2MVRqUWo2cmtfT0ZZa0ZzN1lzQVh2X3IwalM1VVdtbHRnc0NpeGhuMTEzdXhOMnYzamFWSXg?oc=5",
-    "source": "신아일보",
-    "date": "2026-12-05T23:27:46+00:00",
-    "day": "2026-12-06",
+    "title": "KT&G, 제63회 무역의 날 ‘9억불 수출의 탑’ 수상",
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1aM1JKS3V5dW5GMVE4VTNJVGJMc3IzUkFsVU9DWG1jOEJiaVRVYV9pbTBiVjdqenVvdGpudm43OFVUT2JMX2JockFTZUEyRzlsQ0RzQ1FJTUwwSkVsRmtVWU1MZ0poakhfSFFiUDMydw?oc=5",
+    "source": "데일리e뉴스",
+    "date": "2026-12-07T00:52:00+00:00",
+    "day": "2026-12-07",
     "cat": "policy",
     "score": 6
+   },
+   {
+    "title": "KT&G 무역의 날 '9억불 수출의 탑' 수상, 9년 만에 수출 기록 경신",
+    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBMZWpDVDFydkJyeHI1QVR6QUVKU1VYaUJLQng5UnJZbm5aSm51V19lTG05WjFUVTlkTDNiMUl4UThxV1E5SjdVTElHclBtdm13a3d0ODZrLXVKM0sxV2w2T0RkNnVES3ZUSW1SVXhPNXVCZkU?oc=5",
+    "source": "비즈니스포스트",
+    "date": "2026-12-07T00:36:21+00:00",
+    "day": "2026-12-07",
+    "cat": "policy",
+    "score": 6
+   },
+   {
+    "title": "한국·메르코수르, 5년 만에 무역협정 협상 재개…수출 다변화 모색",
+    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9JdjA3UlVMcU9sRmNMei12dE9vZUU1Vnpoa0Y0OTZMX1U0UG1qajVnOG9COElOSzAtWE93aXREZHlKTGtKSnpqeXVXZTlXTUR6WGMtMlBFcU1NNFZOZVptaHgwRUg?oc=5",
+    "source": "Dosya Haber",
+    "date": "2026-12-06T11:22:00+00:00",
+    "day": "2026-12-06",
+    "cat": "policy",
+    "score": 8
+   },
+   {
+    "title": "[인터뷰]이수태 무역협회 부산기업협의회장 “부산 제조업, AI 기반 스마트 혁신·물류주권 확보 시급”",
+    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA2S1ZEbF9naVctbHliWnpkREYxY0YzTVkzRmxxTUt0SGZKYmZhcmtzYkEzZ1h4aFUzUktGNjQtVnMzZUVKb3BONFZZcm1SVS1OWVk4aGtrSXhSNDJ6V08yaXgzUUp5T1hEbkZoWTBtQzkzU2Nj?oc=5",
+    "source": "부산일보",
+    "date": "2026-12-06T08:22:39+00:00",
+    "day": "2026-12-06",
+    "cat": "logistics",
+    "score": 7
+   },
+   {
+    "title": "한국, 남미 관세 동맹 메르코수르와 무역협정 협상 재개···5년 만",
+    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5FX3EtYlVtQUpta0kya1JQQk1KZXJuUWJuS3R0ZzVyX0tmcVdrM3RCTUJtZUJkWkxHQTZNUGxNd0VRWUt1Vzdyd3kwcXkwZzA?oc=5",
+    "source": "https://www.didimkorea.net/",
+    "date": "2026-12-06T05:44:10+00:00",
+    "day": "2026-12-06",
+    "cat": "policy",
+    "score": 8
+   },
+   {
+    "title": "무역협회 \"내년 수출 1조4000억 달러 전망… IT 호조 계속\"",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1oS2NQVkh3OG9jMUVwdGFfN0RndnYyamtwRmktbnlsRGxjQ3NJMmZSRzY5XzR4X25KMjNIZl9ublZVaWFPTzZ6VUw3dDNOQ1MwZDE2ZUZDNjl5M29GNmRrZUk4YkJ2ZWNqd09lLXZR0gFzQVVfeXFMTlBmLTE2LUxHaVZGemFmcTIydzNUUjZENmpqbUo2N1VwanZvZldUV3VGNVhhcmQ4R0ZHdmd3ei1LdW80LW93c1haWTVNQmpHX0N5Mm9FQ3Fjc3VUWnpoLTJ6QjkycFlVeE5KN25IT2NtYUlmRQ?oc=5",
+    "source": "한국일보",
+    "date": "2026-12-06T04:55:00+00:00",
+    "day": "2026-12-06",
+    "cat": "policy",
+    "score": 8
    },
    {
     "title": "코트라 통상정보로 美 관세 22만달러",
@@ -1622,89 +1676,107 @@
     "day": "2026-11-07",
     "cat": "policy",
     "score": 6
-   },
-   {
-    "title": "충남도, 미국·EU 통상 변화에 수출기업 대응 전략 모색",
-    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9fNk11NEMyQ19WMVZya2NjelpjYXBxdWFydUJtQkVBVU9ERmhrZFdFVVNTNXdzLXdzZ2dWX21PcTAwN1hRdWNHZHBvRzZ1WFN4NlBiMGcyQ1RBbV9WTXc?oc=5",
-    "source": "놀뫼신문",
-    "date": "2026-11-06T14:33:48+00:00",
-    "day": "2026-11-06",
-    "cat": "policy",
-    "score": 8
-   },
-   {
-    "title": "남동구, 카자흐스탄에 중소기업 시장개척단 파견…중앙아시아 판로 확대 시동",
-    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1PNXlIN2lMOTNHR1c2eFkzd2pEWjZTMm5adndLSWNlRG5rZ1c0SmktOVZLU0s3ZWZKZ3luNloxS2RBdWRZaHVrSTR6emlxNnBXMG1SMTJyRlVwWTFWU2puSHpJZkQ5dHk1VURxTU5ia9IBckFVX3lxTE8tMlNmc2Z2S3FUWm1Gc1VXXzBZc0l0MllJTzFfa3NtNnVqZ25Ca1hZRnZJbEZqWGhjZGZIcDdkcGs3VDBNVHR1Z2dDQXVzSVRJQW8wOHpQMU96eHp4TzM1ZDl4R1VIR3UwVUZvTXNkdFFHQQ?oc=5",
-    "source": "포커스인천",
-    "date": "2026-11-06T12:40:02+00:00",
-    "day": "2026-11-06",
-    "cat": "cis",
-    "score": 8
-   },
-   {
-    "title": "[기획-무역 FOCUS] 호주, 9월 무역흑자 28억 호주달러…연료·금속 수출 늘고 금 수입 급감",
-    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9zdWZqR3dwN0JuSW5zLXlYQ1BlWU5TZ2ttM1E2ZHc0N1BvOUlGVmtFYUZ3RUpfaXZtRWlCc0t4UmxMQS1SUUptNW5JaWtOWmliQVJYaVFHRHBXajRYdXJKZkVsZmNGdHNz?oc=5",
-    "source": "국제통상신문",
-    "date": "2026-11-06T10:27:08+00:00",
-    "day": "2026-11-06",
-    "cat": "policy",
-    "score": 8
-   },
-   {
-    "title": "인천 남동구, 관내 중소기업 13개사 카자흐스탄 파견… 중앙아시아 시장 공략 본격화",
-    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA1RTNDaTAweGJNd2o1OWhIUy1sMnBJbDVSeFowVzdGNUpiMmplanhCalZadjY2Vk5VNkh2Q2gwRlFDbzdGZ1hKYkhjdTFPYzdLQl9Fb3ZRT3dZdWIwQlFtTVBMUFRTOVdQ?oc=5",
-    "source": "녹색경제신문",
-    "date": "2026-11-06T04:09:12+00:00",
-    "day": "2026-11-06",
-    "cat": "cis",
-    "score": 8
-   },
-   {
-    "title": "트럼프, 선거 참패에도 '관세 300%' 강공...한국 수출기업 압박 커지나",
-    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE11YVVhTGFKUHlFRlNVTERsa3ZueERET2laZW9ncnd3VThZcGFlOGlkZzFqTENPMXZnbVVqWlhvdFNmamZ1YTFtRTZyNUxYZ3k2bVhDMFV4RGJQSXRPeTBxY2x4czk3ZWRZVFRDcmpEeng?oc=5",
-    "source": "위키리크스한국",
-    "date": "2026-11-06T02:14:00+00:00",
-    "day": "2026-11-06",
-    "cat": "policy",
-    "score": 8
-   },
-   {
-    "title": "'중앙아시아 시장 공략'…구, 13개 지역 중기 카자흐스탄 알마티 시장개척단 파견",
-    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1raWI5NmJpcnVBbFZXdFJkaEhuNVdYb2hOTjYzMHJfS1QyNVY2YUUzU1hENHJMWFV1bmZrel8tQUJOZ0lrLTJITkUtbUdhRUZLWTlvNUxuRDlIRzQzQlFJWkZJNnRvN190V2tEd3BHUdIBc0FVX3lxTFBscDdWN2VIZjI1YWtMOGxtS3ZvamltdmNmelJtV3VhNGotV2dLeDlrbjY4R0hLakNWM2VsdkE5d0tyZWQ3Z3cxbm9pVEpfeFVLZU9CZ2xtajVKVkNCbWJic0RLMXRyVDdkZU1tQmMtQ1Q4ZzQ?oc=5",
-    "source": "남동뉴스",
-    "date": "2026-11-06T01:20:43+00:00",
-    "day": "2026-11-06",
-    "cat": "cis",
-    "score": 8
    }
   ],
   "en": [
    {
-    "title": "Blocked in Poland, shipped from Italy: EU lawmakers confront gaps in Russia sanctions",
-    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE40aTNUVFBHbU9MZEZtek1BcGR5bkdHd0JIWDM2UktRTTBlM1FHMHY1Ui01V09KZzg1cm1SX2lkSU92aHB6MUNrUnF3XzU4Rkg0WUttZlBNMHpFNGF5cy1oYUtMTXNlWWpCTHNlLVJPdFBBNVlVYWRoTlR4OA?oc=5",
-    "source": "EU Perspectives",
-    "date": "2026-12-05T21:08:29+00:00",
-    "day": "2026-12-06",
+    "title": "Russia obtained over €100 million in Nvidia parts despite sanctions, Yle finds",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPX1pCVVF0R182UjdicmhsRFE5RXV5VWpQazI3U0owM3ZLRnlQZHhIN0JScW9GOGJBOFZfVFRjQlhkQjlfTFY4NUhxZk1GSDZPSDR4S0tQZ2QweVFjVXFTODZQQk5DWW1icmx4bV8xNFRTZnNXME5pQjBYV1BtVktDdktWZXFOUmNjejV0R3djeTVyRnI4d0t0SkNWcnE0V2o4X2hlQXBHYXNsUHp6XzZr?oc=5",
+    "source": "Superpower Daily",
+    "date": "2026-12-06T22:08:30+00:00",
+    "day": "2026-12-07",
     "cat": "cis",
     "score": 8
    },
    {
-    "title": "Can Ternium (NYSE:TX) Stay Undervalued As Tariffs Reshape Steel Trade?",
-    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOSEY5OVFYX25hMGtZREVWMkk3WmgyeE11RkNoSUVOSkZtclRWZnVBUnlRQVhmQjhEb2ROUG5RWWQyQXpIeWFTS05wUXlyUDRYYkNfdU9NRXZTSzBLTnMyQXF0dlAtaDZ0VWwxTTNiOTVUWmlJUTltTzRRaFRqTDJ0YWVqR1RMa2VDZ1UyMFRCa1dsTUhIcGRqQnpLM1lsdw?oc=5",
-    "source": "Yahoo Finance",
-    "date": "2026-12-05T21:07:58+00:00",
-    "day": "2026-12-06",
-    "cat": "policy",
+    "title": "Accepting any U.S. tariffs are a danger for Canada, warns former trade negotiator206",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5Lems4V1B1bU1vbkxMcVhVbG1La2hUM1ltRk1JelhoOHUtdWtRQWVqY1J3RFpKa3IzenlyYjVJVUozYUtTVl9RSkVrSUtlMS1YUjE3cGF0Z214Zw?oc=5",
+    "source": "CBC",
+    "date": "2026-12-06T22:05:55+00:00",
+    "day": "2026-12-07",
+    "cat": "world",
     "score": 9
    },
    {
-    "title": "CNA938 Rewind - One year on, how has Trump’s Liberation Day tariffs reshaped trade?",
-    "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQZ0xYNFFSdjlJaUN5eWtkX0lIRDVVNzBUdExlY3RLNmRELUhjOU5NQU5JUmxoQnFHREdwQ0pYWDJCSFFKUUtQVGVreE9kRllqQ0ptNFUxbWg5c3JQZ0ZaR0VRUGVBR0Rya0RpMmprTC1vVG03eHdTQ2RtZ1FRUUdYNGROQi0wVUNxcU9EUExyQUhObzVPSWttenEyaVJjeHhCMWxtWEtId1RqSFZHUXdvVXl6NXR0N19BTGtQMTFTbDB2S254X0x6bGxEQjFBcHExc01VTjZJSW4tWmNQMDRCZWpmMUhvamRDTHhv?oc=5",
-    "source": "CNA",
-    "date": "2026-12-05T19:39:18+00:00",
+    "title": "Iran attempts to defy US sanctions by hosting 10-nation trade summit",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPRmt6UlBCTGFOYzlaR1Fmb25mTTlsT1ZpNGZ6aGZxOUJWaTYyeEFyc1ozVEdmTEtpYTR6OFlwMHBfb1hZdXN4aGF6TVBCR0JJMWhUZi1xRXFsVUNMdzgxb0FXYnNEVlVOOW5EQ1JaY0tmbkpJYWhvX0hzakpSMVhRWDlCVW9heFFMaS12TVV3Z3FJM2pVT1FTR0NsSS1TS1IwTHdJVA?oc=5",
+    "source": "Roya News",
+    "date": "2026-12-06T19:09:41+00:00",
+    "day": "2026-12-07",
+    "cat": "world",
+    "score": 9
+   },
+   {
+    "title": "The Negotiation Plan with Russia Envisages a Gradual Easing of Sanctions ᐉ News from Fakti.bg - World",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPVks5RzZ6MnUwWjlxVENlbVk1Z3ZvbFVmZmV1aXFTcm56YThlUVRad1pxbl9zQm9FdzhQUXdURkxmR0p3aFNnTHJfRTF3Zl9pcHh4WXR5b2JmeXE5Ui1nRE1mcTkyd3FwOFlvLWpQZHNNM2xuaVdPRzAxcno1SVBtaHdQY2RUU09hb0dHWi1kdTJGUlh4cjluWFVydXl0Y1dzOHZrVkpvYmt3RFk1alhr?oc=5",
+    "source": "Fakti.bg",
+    "date": "2026-12-06T17:15:00+00:00",
+    "day": "2026-12-07",
+    "cat": "cis",
+    "score": 8
+   },
+   {
+    "title": "Kazakhstan Ready to Increase Manufactured Exports to ECO Countries by About $1 Billion",
+    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPWnJmeUFiazZBUEtxUXdWYjN0Wm1STUswb1duaFVNdmptdmEyUV90NEQ1YXNkb3hwVXdwc2s3eDlsNWFSWDhGVEM3YnZDMGk2WVhCX1hjbGNnN1ROd19HaUlfdjdPbTh0d3FhTjNPS1BWUHN2S1pfR2FCakVwaURkcG9YZkJhdFg0MXFEUzlYYndfbmkwTGtHTW80RTlzVTRTZWkwc1JFbWtUMG1nTjZKMmFqcFZxM2N4QlJ3dzNGNlY5Qy10anNnNUlfSkpDZw?oc=5",
+    "source": "Dairy News Today",
+    "date": "2026-12-06T15:49:03+00:00",
+    "day": "2026-12-07",
+    "cat": "cis",
+    "score": 10
+   },
+   {
+    "title": "Japan Imposes Anti-Dumping Tariffs on Korean Steel",
+    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxONmVQMzk2RGdPaWtTUV9iWk4wcF9RVnR2M1ZmQjdBT1BpWXZWd1U2aFBMUEV1bDlRMTIxVWFDNE5WRmE3ckdjQ3VCV1FfS3RuYVdVU1l4WHY0dG9aM2lWanNwaC0td1k5NHJBdHpocG9lWGtuVG1BMm5famlteS11dFRlN2I?oc=5",
+    "source": "Wisevoter",
+    "date": "2026-12-06T15:43:00+00:00",
+    "day": "2026-12-07",
+    "cat": "policy",
+    "score": 8
+   },
+   {
+    "title": "Afghanistan, Uzbekistan Discuss Customs Facilitation, Faster Exports, Technical Cooperation",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOV0tOeFBMaF9FX3RZU01HNGowS1dWSE80c0dXZ2dIYWJTcmhjcHkwMTZhYlN1UEh0S0pRb0dHWTlIV1p1eFhUSXExaXZZeTZlY0NfVjlKdTBEczE5ckZmUzJkZzdqSHpfaWdnVE9IVGhhbFliaFZ3d19XaE1uRGtJVXNBa0tuaTdFM3VkMER6MlJoOU1vVzdURGJfNlkxbGw0bFNJTk84TVZ5Y0hmdU5rZV96QVZ3RFZmY2c?oc=5",
+    "source": "باختر خبري اژانس",
+    "date": "2026-12-06T11:44:48+00:00",
+    "day": "2026-12-06",
+    "cat": "cis",
+    "score": 10
+   },
+   {
+    "title": "Doerkson Wants Section 338 Tariffs Removed in Trade Deal",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOYVh2U09tbjhLV1Z2WTFYTTIybUNBcGVERnMzRXlES2hsQzZtMk1WRDZfcnpORng0dlFFYm1xSnQ0NjFOUThKaDByQWdNMjNiTVhTN3pBY0JlNVFFbWNidkJFYzVzMDVQUkVZb2lVUUQ1dmdxVnRZbG1FUWQ0emFhWDlKeDdkdTBI?oc=5",
+    "source": "Wisevoter",
+    "date": "2026-12-06T11:15:00+00:00",
     "day": "2026-12-06",
     "cat": "policy",
-    "score": 9
+    "score": 10
+   },
+   {
+    "title": "Afghanistan and Uzbekistan discuss faster exports and customs procedures",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQLUpFWUhrNEJkZGhyTlM3UktUX2JKZ09pMlY0aW9GTGlmX3NBWjVyMkFZVjBObG5rYzY3d0wxMGMweUxMS3hXQl81UC1VZW5sS3VmcFozaHRQdFBaTC04QUtnelkxU0t4cWRkbHYxWllGZllLUjZmNFlvWENTX1pHVzVodHZTdjJrdTg4WS0wX1JGbV9aOHVMbUN3bkJMTEJPc1hHcjdB0gGmAUFVX3lxTFAtSkVZSGs0QmRkaHJOUzdSS1RfYkpnT2kyVjRpb0ZMaWZfc0FaNXIyQVlWME5sbmtjNjd3TDEwYzB5TExLeFdCXzVQLVVlbmxLdWZwWjNodFB0UFpMLThBS2d6WTFTS3hxZGRsdjFaWUZmWUtSNmY0WW9YQ1NfWkdXNWh0dlN2Mmt1ODhZLTBfUkZtX1o4dUxtQ3duQkxMQk9zWEdyN0E?oc=5",
+    "source": "Ariana News",
+    "date": "2026-12-06T10:10:55+00:00",
+    "day": "2026-12-06",
+    "cat": "cis",
+    "score": 10
+   },
+   {
+    "title": "Afghanistan and Uzbekistan seek to expand customs cooperation and facilitate exports",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPWkVFQncyeWJmT044MXI1RVE4VDZQRU1rWjR6Sy1HU0RXNDlPSnlzbEVWa1B1azVzZGxZWHVwSl9OSFpudlVaWnotRDB1SXVaNDdGOU91NlZXVjNZOVFUd0hMTWtla2VYemxkcWdtLUl6QzV4UGo1dHl5YWljMUx1eWJKWUYyT3YzWHNzRzFqNVRYVElTcnZQMV9xcTltU0h5MmUyWGdCMUtEYXc2cmVlRkJJWlh3WklRQ1ZXNm5B?oc=5",
+    "source": "امید رادیو",
+    "date": "2026-12-06T09:40:37+00:00",
+    "day": "2026-12-06",
+    "cat": "cis",
+    "score": 10
+   },
+   {
+    "title": "Auto trade hits the brakes: South Korean car exports to Kyrgyzstan plunge by $1.2 billion",
+    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQZEc0QlhhOHNPRXVsTlZsZ0RpVUdzaV9nbjRaRWVoMk9wVEdjdGpEajFHdWJBSjRwZUpCNmxjZk05ZGRzMTBxZ1MtSURqVWdtOFRZUE1pUHZIbzBZX0ZVVVJRMWlOWkh4MFIta3FiNVpaUWpVSC1LLUE0dXlYc0MtOGUwTWZjdw?oc=5",
+    "source": "Economist.kg",
+    "date": "2026-12-06T08:01:12+00:00",
+    "day": "2026-12-06",
+    "cat": "cis",
+    "score": 11
    },
    {
     "title": "Nigerian SMEs Face Export Hurdles As Bureaucracy, High Tariffs Undermine Global Trade – WTC Abuja",
@@ -1714,24 +1786,6 @@
     "day": "2026-12-06",
     "cat": "policy",
     "score": 12
-   },
-   {
-    "title": "Russia acquires over €100 million in Nvidia chips despite Western sanctions — Yle",
-    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxObUpINHJvX0c0M2VkZXRyaVdvSTlUelZkUWxtNGJLb0ViellMS1NoTmUzbndxeERRV0Rkdm42aHF6R3oyUlEtTEFncGFvUW8tZzhKdV8xTXozaGdZOGdIOU1Za2tyb0lFNTJZd2tuMnFDa1U4WGZNbkNUeHZTYWdLQ1N2ODNSRVZnMjFlQ2ZFT1dJX3hMdUE0cGU5a0d4Zmg3UXhYSS14bjgzdjZ1cUJKR0J5WDhZYm96TVJRcUNxVTdiRUhYTlcwSDd30gHGAUFVX3lxTE02VVlXZFVSRmNJeFZDaC01LWZ5V3RGRUFhalkwMG5DcUFydTNsZmU1NWQzS0tnSU1kZkJ3RmdYN05haWs1WmNuTTNxQVhMci1lNVM4eTRpc2dmX1JuNTYzd0c5ZWN6YXd3bkctdW9zQUQxdjdoMjc2clNTR1ltZTNPNDlTOUZOUmVLcGo4d2c3a2p6dWdxcVhyYUd3T3VhRXJxZzAzb0V2eEZVLW5iNXhuVTkwY2F3dFpIUm5pXzcyS2hRR05WQQ?oc=5",
-    "source": "The New Voice of Ukraine",
-    "date": "2026-12-05T17:46:00+00:00",
-    "day": "2026-12-06",
-    "cat": "cis",
-    "score": 8
-   },
-   {
-    "title": "Dairy goat sector holding on as 50 per cent tariff hits exports to U.S.",
-    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOTmhmV3dtY3lFWURmM21BWS11bHpzaGtReUNhZ0NVLW1WTUxsLWo2SzJPRjZKMHdNZ1JSVERRWEhVWmpRRXc4ZktzVmt3S29KNkZMX2RQVHREWDJJQktjc3J6aUlOdmdfN08tdVBzS0NEbklCUmwzM05CUlMwTEs4djY0VlpGcTc2TlhsOHdSdVA0Sm1CVTI4WktjNUgwYXRubmY2djlB?oc=5",
-    "source": "Farmtario",
-    "date": "2026-12-05T16:59:57+00:00",
-    "day": "2026-12-06",
-    "cat": "policy",
-    "score": 9
    },
    {
     "title": "Kazakhstan's oil exports to UK edge down 0.5% in 9M 2026",
@@ -3298,113 +3352,113 @@
     "day": "2026-11-07",
     "cat": "cis",
     "score": 15
-   },
-   {
-    "title": "Canada-US Tariffs: Trade Uncertainty Becomes a Major Growth Risk for 2027",
-    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQLWlpYXV1SmpLZlM5dlFCU1l2ZWZDaDNHcng4S0tXbEtuYzAtOVk3SUo5bk8zaWdhVjc0WFFIcXdVRWpDVmU5STNXNnRRUk9fR3RXLVBaeWRTTktmZjBya1VhWTdSV0k3VjVmREx0V2hSSzh0MUVHWkUyNE1pcEVCeENnY0d3Y0l2MW9JYk50b0YzZ3F1ZHdTb2V2cWh4Y1NFQ2VvWWRSTlp1R3RxT2Rr?oc=5",
-    "source": "kalkine.ca",
-    "date": "2026-11-06T14:11:00+00:00",
-    "day": "2026-11-06",
-    "cat": "policy",
-    "score": 9
-   },
-   {
-    "title": "India-US trade deal: What midterm elections mean for trade policy, tariff and export sectors? Experts explain",
-    "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNWVRZbF9QbHljSGhwbjJqUVZTSHc3NTJGM0lSMzBTY3VzYjBfbmlTSnBVUnFUSVZNMGdicGE5bkE3NktlYmthb1VlLU1uN1BMYUlicHExdUVhcjFsU2xZZVYyaVBRZ3R4a1F6VEx2RWRhMldIYVNORmdTYVhPcnNEVmE0QkZlVXNkbEJTMmJCa3V1SDgyMXlOU3c4RXlRT3UyRFNLdXBOTDhYMGpsTDhBYlZWamRJajdUcnM3dmhtaXlmcU95ZlFiM24wSEZmTEI2V3Y3Z0ZjRTNwd2NYckVpYTY4N0JhbUlDQnIyQU0za2c3V3pZM3o2VVBDanBnMEVsOEHSAYcCQVVfeXFMTVBRMnN3RzhIWnFmbVRCZ1hsTFhNS056cmt5cGRnQ2J2R29VVXFNMENsZXZ3dEdyTW9kSkxuTTBYYy0xel9JeVBaMFY0QWtMVHJ2ZnRWOThLRHdHNnE0MUw1Yi1VRDVhQUN3Mm04Qld2bXk4d0tCZ0lEbEtkMnFlZkpLQ282OVVXOGE1RmExeEd1Z2V5aWJqWlpkbmFJTVF0TzlkNEZ6VWZTQXRiNXNWQ0YyWjNmLXkyM3NITUFHbUhCdWU1MnU1dHVfcVF6d0x2X0Y3R04xQXZDQlJMbVFNM0hxOUN3aU42R3NucXppNWQyX24xUWx1Y2JTX04yNC0wZlJ0ajV3UUE?oc=5",
-    "source": "Livemint",
-    "date": "2026-11-06T09:50:41+00:00",
-    "day": "2026-11-06",
-    "cat": "policy",
-    "score": 10
-   },
-   {
-    "title": "Kazakhstan extends ban on oil product exports for six months",
-    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB3aEpjRkhNN1pIQkxtSVktbVFBOFg0UzFiYTZPZW9veUNBWEZ2dXVYMU9sQjh3VnNvYnVacFdQMW5XdlRXbkNja1hvdW5zbl9KOHBNS2FFSl9UVDI4WkJF?oc=5",
-    "source": "Trend News Agency",
-    "date": "2026-11-06T07:59:19+00:00",
-    "day": "2026-11-06",
-    "cat": "cis",
-    "score": 10
-   },
-   {
-    "title": "Trade and investment cooperation between Uzbekistan and Kazakhstan: infographic",
-    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNQVdaRVZucnlQUF9mQklqZHo0ekdXMHlSU0hQT3U0bXJOWkJkdFhOa0U3NnhpOFQ2cXVfNlRkYUtEOUJRZFZDRzRlMnFFQm05UWNSTG1zX3NuQUhqcVo3M2YzaWNJczBMVjQxOXdtN2xBcElIVm5oekRhTWpzU1hoVml6bHNzSm1XSjlWeWlqUFl6Uk11dG96bTdEQy1kaXVYVVk0?oc=5",
-    "source": "yuz.uz",
-    "date": "2026-11-06T04:56:00+00:00",
-    "day": "2026-11-06",
-    "cat": "cis",
-    "score": 11
-   },
-   {
-    "title": "India-US trade deal: Democrats may challenge Trump's tariff policies, but will exporters get relief?",
-    "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNR2h0RFJfMVZkdGZnWDFwWDE5ZmFNQU5TTTJDWkNNWENod2RqVGF5OEVKS2c4V2ZVVThZRUFxbHQzMTJWNGpKMlIwMEU5NkJSTEtmZTQ5QnZzaVl2TnpFUXp2VnJIQWJHTUJfWnBUanNIOXpULWxFWndKd2d6VWRMN3RWcFAwTktjU2l3eVFja25SNzdBSzNiRDBWV09tOGtxOEYycWl1QXBGU1BiZ184eUEzUmd4RThPTWVvOVRGNDdYNTFzcy1iaVM4eWFmaVFRWkw4V1ZPcGhScTQteVkzZFFQaDJIYkhxb3p1STN4SklMT1A0NWlj0gH8AUFVX3lxTE91SE1hTlZRaWtuU3pQWmZvMVFBekI4MjZ1S203SllaQzlzaTlHNTRjTmJROVJqclRDV0RvYklFSHJKT1F3emh6cV9ZWmFwOFNoQklQaXVNMWtLbnFXMFRjclp2ZUJhODZGbDcyODM0dnRCTXo4WUNtRmxDUlhxVm1NenFrb3FLX0dWS19BRTlEV3dicmNBRVJQbDRIdnhyRnBqYTBEbll1MVVoZzBfSVJZN0ZMRDhOQXpXZzZ2WElXYmJFRU9BSjBzYlhrQlBBUkVpd3NoUmZibTRQaHpGRnJnLURkNXR6bTZMZVRkNGtfT3VUa2lIN1BJZDdiOA?oc=5",
-    "source": "Business Today",
-    "date": "2026-11-06T01:50:07+00:00",
-    "day": "2026-11-06",
-    "cat": "policy",
-    "score": 10
-   },
-   {
-    "title": "Kazakhstan's crude oil exports to Singapore rise 2.6-fold in eight months",
-    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0zLXM4cDNQVl9NZ0hvVTdRNnJHQVEtZG9FdjJkeXBVNE5qdzlHR1liLXlodUM5bDB6YzM5UkczZ2lfTWxHNHlJVVdoS1lYZEtqTEJKSGpteXE0VGx5T1N3?oc=5",
-    "source": "Trend News Agency",
-    "date": "2026-11-05T23:12:38+00:00",
-    "day": "2026-11-06",
-    "cat": "cis",
-    "score": 10
    }
   ],
   "ru": [
    {
-    "title": "Перепродажа больше не прокормит: что ждет казахстанский бизнес в ближайшие пять лет",
-    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0zaUJHVHJUcXk1Q1I2aWtvNHdaYXJfY1A3UkdwTjV4VVEzbDJSd1lJLW93Y0dSWWRnRzFvU21YVjRZREZkel9WMlEzN2JQWEkyXzRhNTQyNmtFZzB4SUZIbk1UQXZUM2h3MXc?oc=5",
-    "source": "LSM.KZ",
-    "date": "2026-12-06T01:27:56+00:00",
-    "day": "2026-12-06",
+    "title": "Заказов больше, чеки меньше: что не так с онлайн-торговлей Казахстана",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPcUNPNVltanRKY180QjhNNDdLU01Rd0ZIYVIwQTZtSE1GTjlDeW43RDBPWlNpRzZLeDBQbVNPcEdJODBoc2FlQ1dORFFqRUVQWEwzWU5iS002NFJPSEJqV0lUSnRKc2o1bHBMWG5MVDVYSTczblcwVlVMSFFubmsyRF9ocXNTOFBFdDJ0VG5IZ1dyS3A2R2RXU3VNTGZnOWtm?oc=5",
+    "source": "Inbusiness.kz",
+    "date": "2026-12-07T00:29:40+00:00",
+    "day": "2026-12-07",
+    "cat": "cis",
+    "score": 7
+   },
+   {
+    "title": "Бизнес нашел причину грузовых пробок на границе Казахстана с Россией",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNZ3hZb2Z1ZlFhYXc5d0poaXFKNzRjdUZ1Vkk3QnZBcDFFVmZPbUhhd09TUDNXNDJUbFI5eFlKNktUYXJVZlZPTXEwNk16cFRlRjFhaWNRdkhpSnlJbUNWM2tjaG1SaVdic2JPeWVUWnduNGI1VlFqWHNmSHVOYU9UMUtIWjUxbk5WN0hiaGdsbUJVM3lETThkTU5oRTRiekNPMnc?oc=5",
+    "source": "Inbusiness.kz",
+    "date": "2026-12-06T23:39:28+00:00",
+    "day": "2026-12-07",
     "cat": "cis",
     "score": 4
    },
    {
-    "title": "Казахстанские ремесленники смогут заработать на онлайн-рынках",
-    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOc0ZJd2I4Z2pLRUpvazZVemxWSV9JdHVlUGt2Rlp6YS1nVHJKZkVVaG9LdUpBenlGWnlITTRGNGhObWx2Qkp5MjZtRVF5bmoxSFFidUhkYzNGc0NLcTNGSEc1QzNaT2Z1cUcyZGdrbmxVd05kY1o3c3V1dldKNW5PdzVTcGFDbUt5RjBwbDNLUHE1T2l4?oc=5",
-    "source": "Informburo.kz",
-    "date": "2026-12-05T23:30:00+00:00",
-    "day": "2026-12-06",
+    "title": "Нулевые пошлины на экспорт зерна могут остаться и в 2027 году. От чего это зависит",
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOaW5vMjlHa2pPVERKNE5Md1FfdzhmVlJZVzJuNzViUU5fUnE4ODYzTXNLMzhUMnIwM0p4ZTY3QWd3cGJBckJhR3oyeDMwb2JYQ3AzZzVQdXBlRm16TjU5b21uaDhUSnlNQTNlLUctSktHVkJjMHk5dS05dzJhTjk3Q0ZKYjg5SFJrXy0tZ2hLcU9zc0RCdi1qTEc0MDBQa0hlWk1BelZ4TVdIQkJ4cEh6VXRrd2FrSW12Zkg3N3hVZFEzSzg?oc=5",
+    "source": "prospect.com.ru",
+    "date": "2026-12-06T21:23:27+00:00",
+    "day": "2026-12-07",
+    "cat": "policy",
+    "score": 6
+   },
+   {
+    "title": "Надёжность на уровне Европы: как Thomas Murray оценил фондовый рынок Казахстана",
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPcnEzenlDWjFYY01NZlhpeUNWMmN3Wm5velJnRk1DMUNlTGZ4WUhzR2gyN0FibENYejlJWFpkV3FpLWJiSGxYZ1l5R3AwMGxCRkxLQ2ZlbG1VWjlOeTdlUnFrWUFyT2w0Mm1oVWQ5bGpFQmdxQjk3Tzd2cUltS3gycDBDQW1RcWl4M0VWTjdybDA2Zw?oc=5",
+    "source": "DKNews.kz",
+    "date": "2026-12-06T19:42:00+00:00",
+    "day": "2026-12-07",
     "cat": "cis",
     "score": 4
    },
    {
-    "title": "Казахстан и Китай намерены усилить торгово-экономическое сотрудничество",
-    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNM2N4SVAzNDVGdFFuQlU1Zml3WXJ1Y2lJMmVxSmhwZUY2MTJDdFJDdWFReHN6MEN2eVF2Tl9ITEZnd3VGT01wWGp2bXdlOUVlMG5Vd3dXRzNIR0ZBX3hEN05uVk44aFJjM2MzakNfQTlyaFF4ZExsYjNRb0Y4UVlRcTFnLV9EODJkUFNGaEp1Ykt2RG9CWjNyTE9xN19GN0ZjZjh1eUJUc091THZjc0xJZQ?oc=5",
-    "source": "PrimeMinister.kz",
-    "date": "2026-12-05T21:53:28+00:00",
+    "title": "Виза в Узбекистан для казахстанцев: нужна ли и на сколько дней",
+    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQVDlHQVItNkFVWjlMZ0tsbGZ6Njl5d29NTWh3TUZ1VHFiUDlJNTZhYnpHNGtpS3JURjdRaDFsSTJwQWFlOFBPRHlQdUQ0QjhMcEZ6UE9jWVB2dXBVSmVEelBMVUxwbDU1ai1fd0FSRWlFZGRMNktCMktsZlNwTGRLdllZTWnSAYoBQVVfeXFMT2dSZFFRRzEwWTZhZk9WXzZnRGNzUTVUSGpmeDkxSnlWQmJ4eXJicEtpdmg2b1lMTzRoRndkbi05WEZzdkVaM05vc28zV2FqSXY2d3ZQVzBFeURHOF9sQndfbEtCdlllR3ZIR3huVHhZbmFEZDJ4N1VWWVljWjBnV3gzOWd1QXFFTmtn?oc=5",
+    "source": "TravelPress.kz",
+    "date": "2026-12-06T19:23:00+00:00",
+    "day": "2026-12-07",
+    "cat": "cis",
+    "score": 8
+   },
+   {
+    "title": "Патрушев заявил, что экспортные пошлины на зерно в РФ с января могут сохраниться на нуле",
+    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQeHE0MEQySWRlcFhiOF9IQVozWW9lQlBXZkgzVUM5RnNDU2RTQTk3VkxPV1R3OU1LcFJtdGx0MmFRQWpqRl9kd2dYd0hKVkQ5S1NGSzVuYlh0VmYzNldsaFBKMUt0bDduelJSXzd6WFloVnJlUDVRM21FOWhtZjgzYnNsakROQS14a2M4NW9xRkZITVlXdnBPY0lsSDlxU2owNnREOVRvam13SjhURVBZR3BVNkFVREx6ZVgwWnlzSlRzclc2RFd3QUkxR2hfT1JJ?oc=5",
+    "source": "prospect.com.ru",
+    "date": "2026-12-06T17:02:06+00:00",
+    "day": "2026-12-07",
+    "cat": "policy",
+    "score": 6
+   },
+   {
+    "title": "Объем внутренней торговли Казахстана вырос на 6,2%. Қарағанды Онлайн",
+    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5xYk43c0NxNVRqSTRrd1FSeTFZVEU2RnlsTFlrMEx4ZTZjeERwZDFySjdJWVc3dHFWcVY3dTZ5RGNfME9rNTRRTHppTmJHZVQ5V2lsS2VGbnRIYnpFcXc?oc=5",
+    "source": "Новости Караганды",
+    "date": "2026-12-06T14:03:00+00:00",
     "day": "2026-12-06",
     "cat": "cis",
     "score": 7
    },
    {
-    "title": "Казахстан и Катар усиливают партнерство",
-    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9lRXFmTG1VcVdYRlRlcjZhZFdwUERMbEZJZFNiTkpvdDdmaW13amZDTlZrV2lpbW03c3hqNGhmbmFTUWlfYjE1a0tISFZzMjI1SndZQmxydkRBTXA0MFpEa0VlbmM3ZXhMdUZMLXY0dHhTN0dlUWdkNkU5NjY2UQ?oc=5",
-    "source": "ElemNews.KZ",
-    "date": "2026-12-05T21:32:59+00:00",
+    "title": "В Казахстане фермеров и ремесленников обучат торговле на маркетплейсах",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOd3JCRjUtRzZHOHFlRE5YNkx0ekZQQy1RaUF1X2d4Z2o1cWdSTk5aVlZEeFpLQWZkM0VrMlp1T0l6OERUUW1TLWk4SXJySHBFTlJFNWtQWkF5RHVMcC0zSnBZY05mT2dwRWdzOW5TTGVsQUc4WTk2NE5KWHZLb3JkSXRzVXBPVzJVSHpxMFB4NXNFMkkxYVBnSHE1cGxXVG9MQ1F1YUxnX2RSNzBaVnlLSjJhdjJ5VWhH0gG-AUFVX3lxTE9abXBuZzB1aFFIQVdBVlVLeTVxZDR3RjhMdjNHX3pCbVplc0ppMnFnRzVKeGVKX3ZySWNJUnNSekRKUW5VUURRdU5mdXdKUXJpUEQ5Mk42Mk5ob3Y2RWdxU2ZpNnVGQzVHb05VRkIzYmhOYnJDRVdDS2xEZ3pfNU1jVFJtNUt1YlpuRC1BMGZjZ0NOemJGeENlMnZxMkIzejNaRVo4QlV5cTdvcHhlUk9XTnh5REcySUhha3pZQmc?oc=5",
+    "source": "ru.elordainfo.kz",
+    "date": "2026-12-06T08:24:26+00:00",
     "day": "2026-12-06",
     "cat": "cis",
-    "score": 4
+    "score": 7
    },
    {
-    "title": "Казахстан и Китай свяжут совместную переработку с логистикой через порт Ляньюньган",
-    "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE43ZUVjdTBmZjFwc3RXdXptUnljcXlkZHdmZlBxZG1uLXF2M3dCYzZZRWJJOWJaNVZMWE8wSXB1ZnNzVTYzSlpoM09R?oc=5",
-    "source": "АПК Новости",
-    "date": "2026-12-05T21:02:57+00:00",
+    "title": "На Казахстан приходится 96% импорта аграрной продукции СУАР из Центральной Азии",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNSmIxU1M1VGZDaDJSWGNWdVBzWkpsdmlkdUtBZDRIaHpmN2hHQ2xpNm9DYnRZbDBwQldpbmdiaF9VNXNwOFRiTnZnNTB0UXZlSmptZ3ZpZHpqZUxqekhBM1BUWFdiZ292MTNVSWllLTFOSUdzWUZ5RktJUGZXQUlJQ3otM1hkOGQ2WnR2V2FmdmhJLTVKbEJQSlJ1Q3NmQ2M0R1dRTzA0OEJ1WEQ2TnhN?oc=5",
+    "source": "Kazlenta.kz",
+    "date": "2026-12-06T08:12:50+00:00",
     "day": "2026-12-06",
     "cat": "cis",
-    "score": 6
+    "score": 9
    },
    {
-    "title": "Казахстан и Катар намерены придать дополнительный импульс политическому и торгово-инвестиционному партнерству",
-    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBQTGpNLXljWVUtei01NU5FT011NUFQLWJDNmZqbW16WkpsN2k4cXNvdWdpck16V1ZzSzdWTWxTWk5IMXFvVEhxakxXc0M0RWlSVWlBVkREeFhkaU9NZjlYQUFBTmhqeU93UU1DSkdn?oc=5",
-    "source": "GOV.KZ",
-    "date": "2026-12-05T19:09:41+00:00",
+    "title": "Внутренняя торговля Казахстана выросла на 6,2%",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQaTJZUXd4Mldkckl6ZmFWcVprQkpGY1BpaDc4cVcyM2FsTWFNa0dVUXdSeVIyUEJpTnNqUUZYY1VrMk80N3otbVRFYmdMajlZakVQdDREY2k4Tm1lSEZNWnBDdEhocS1MWEwwVC1MT3JuSGprSEJKdWdYZjZFSEpHb3cxRDQ2Z1FxM1ZpdUpqYmhfZjJzaXc?oc=5",
+    "source": "Кызылординские Вести",
+    "date": "2026-12-06T05:00:00+00:00",
+    "day": "2026-12-06",
+    "cat": "cis",
+    "score": 7
+   },
+   {
+    "title": "Казахстан и Катар намерены расширить торгово-инвестиционное сотрудничество",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNc3BuYVFPYmpRb1RQcUxac0lncHlVd3ZtTVJraTF3QUg0dG9NdXp2aWdQREZVRTJGcV9qdVN6a3VLLVo5QkRPejZkT054Y01lenpzR1BETFg5SktTcGRfd3l2b0N3WjBGRWZ3T19KWW1vT09kamVBV25KNjYyenZuX0F0VEZnaVJsRjVVN2pTZGhGamtIRWRDZUVnX0c4UjlrQklfV2VCVTFVSkFvVVRB0gGvAUFVX3lxTE1zcG5hUU9ialFvVFBxTFpzSWdweVV3dm1NUmtpMXdBSDR0b011enZpZ1BERlVFMkZxX2p1U3prdUstWjlCRE96NmRPTnhjTWV6enNHUERMWDlKS1NwZF93eXZvQ3daMEZFZndPX0pZbW9PT2RqZUFXbko2NjJ6dm5fQXRURmdpUmxGNVU3alNkaEZqa0hFZENlRWdfRzhSOWtCSV9XZUJVMVVKQW9VVEE?oc=5",
+    "source": "Казинформ",
+    "date": "2026-12-06T03:42:00+00:00",
+    "day": "2026-12-06",
+    "cat": "cis",
+    "score": 7
+   },
+   {
+    "title": "Катар намерен расширить инвестиции и торговлю с Казахстаном",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQUHFrRGI1aWdzdk9PRXJkUDY5cjdVNjE1bEVtUmdzTFktdXM2TGliNDVxT25BbkZ1RnVCcHpZU19nVHJpVVk5MVNtNTN4bDBmX2JGMkpoaGFHdTJKSkxTRkRZenBzSGdHZGpfSlljcTlGMDV6UjVrRVh2T0F4U0xrLWhlY2VNLTZCclkyd1Nxdw?oc=5",
+    "source": "DKNews.kz",
+    "date": "2026-12-06T03:01:00+00:00",
     "day": "2026-12-06",
     "cat": "cis",
     "score": 7
@@ -4974,60 +5028,6 @@
     "day": "2026-11-07",
     "cat": "cis",
     "score": 8
-   },
-   {
-    "title": "Что изменится для Узбекистана в торговле с Евросоюзом с 2027 года",
-    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOTUp4MzF0R1JycV80NU5DZUMxVW1Dd2dJc3IyNnhXUGl2cGFuN2s4dHBSYXdzRE9pR0hIRllSbjFOOG9XZ2xrM19xNVhBa3E1YU1uTkhoQ0xFNnZFTGZVTmpRSTV4R3dNcnE2VWdkNHY2b3FVWXQ5TDFwU2FkeGtHWW44RVJuX2NZYm9DT1BsN19iZ3JXSktwa2pvTEg0Wm1PUEpIaUNoTmo?oc=5",
-    "source": "Kursiv Media Узбекистан",
-    "date": "2026-11-06T14:05:12+00:00",
-    "day": "2026-11-06",
-    "cat": "cis",
-    "score": 7
-   },
-   {
-    "title": "Узбекистан экспортировал 206,3 тыс. тонн дынь и арбузов — Тазабек CA",
-    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFB4dHFSLU1jMjBlMlBfVl9JTGYzV0ltOWJJWEdnaXRveHlzTE1rdm4tdzFJdHNpbS1OREJMdW00Mm9xQkF6WG5UUVZXQTIzQQ?oc=5",
-    "source": "Tazabek.KG",
-    "date": "2026-11-06T12:34:02+00:00",
-    "day": "2026-11-06",
-    "cat": "cis",
-    "score": 7
-   },
-   {
-    "title": "Экспорт ячменя из Казахстана в сентябре снизился к 2025 году — Тазабек CA",
-    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBfQWc4RFRjanBoVU0yUkFoWTFGdjIzeklZcU9UdTlVV1I5SEJCYU1rdzRWNmE1bVdMTXQwVHNHb0JUbi04dmhUUUMtcEtFZw?oc=5",
-    "source": "Tazabek.KG",
-    "date": "2026-11-06T12:06:05+00:00",
-    "day": "2026-11-06",
-    "cat": "cis",
-    "score": 7
-   },
-   {
-    "title": "Импорт из Казахстана перекрывает экспорт Узбекистана: асимметрия в торговых потоках Центральной Азии",
-    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNbWdieXFycVZGSENibXlpMFUzVFJIcnhLa210aHFMOWI3LS1uSDdseVJ6S3RrblliMjE4Nl9qbTB1YjRKanF4dUQ4ZWlLN0xUZXFQNWJlQl9ZbDVxWVhXTVZmenh1YUFQSEpDeTRzVnozUGI0Z3ZYUHJLcElrdXRhUVV5SU5KRDhaOFRINQ?oc=5",
-    "source": "Правда.Ру",
-    "date": "2026-11-06T07:06:00+00:00",
-    "day": "2026-11-06",
-    "cat": "cis",
-    "score": 19
-   },
-   {
-    "title": "Торгово-инвестиционное сотрудничество Узбекистана с Казахстаном: инфографика",
-    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQaFhuWXhJZWV4eWZsdk9sTGZIUFFwUjU1dC1SVzZlNlkwb0NTbnpndEtIVDdEYzVMbExPcTBBYnJGdEhYUDRWbjZIXzh4YzVoZFV4ZmtaNHdmUGZLUF9lSXdEd2RtbUVvM2tyeFNtSnlOdGhEbk9PblQ4ajF6YjBobHlEN29jR0xiekEyZDVySUlUaVlTbjg2ZHlOVkU5c3dMOVJv?oc=5",
-    "source": "yuz.uz",
-    "date": "2026-11-06T04:56:09+00:00",
-    "day": "2026-11-06",
-    "cat": "cis",
-    "score": 11
-   },
-   {
-    "title": "Инфографика: Торгово-инвестиционное сотрудничество Узбекистана с Казахстаном",
-    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNalg0NDF4a1BLMUhJb3VDNTNaX1N1NXA2cUY1eTl2SG9kV2NQa0ZWQ3VGWk4xdVROdzNJRHJrWGJEY0gwYndZM1Y2blBpUXdIVFNqZUJtTThMYzlJaGg1OVNTamlZM0QwYm5RNy0xd2F2LVRwSnVqc0YxalUtSlVfVWRzZEVkODVLSkV3S2lIQWRzZG53Y2RyUWNoYW9kSzFqa1pBeFdIRQ?oc=5",
-    "source": "Review.uz",
-    "date": "2026-11-06T03:19:05+00:00",
-    "day": "2026-11-06",
-    "cat": "cis",
-    "score": 11
    }
   ]
  }
